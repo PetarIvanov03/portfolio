@@ -95,12 +95,9 @@ An app links to `report/?app=weather&v=2.3&s=Search`. Its name has to be in `APP
 
 ## 🔁 Releases
 
-Work goes from `feature/*` into `develop`, the default branch. A merge of `develop` into `main` publishes the site.
-The first time, in this order:
-
-1. **Settings → Pages → Source → GitHub Actions**.
-2. **Settings → Environments → github-pages → Deployment branches**: allow `main`.
-3. Make the branch `main` from `develop`. That publishes the site.
+Work goes from `feature/*` into `develop`, the default branch. A merge of `develop` into `main` publishes the site and gives it a
+number by itself, `2026.12.1`, with a page under [Releases](https://github.com/PetarIvanov03/portfolio/releases).
+In **Settings → Pages** the source is **GitHub Actions**.
 
 ## 📚 Documents
 
