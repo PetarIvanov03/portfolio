@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>Петър Иванов · малки уеб приложения</title>
+  <meta name="description" content="Малки уеб приложения от Петър Иванов. Всяко отговаря на един въпрос." />
+  <link rel="canonical" href="https://petarivanov03.github.io/portfolio/bg/" />
+  <link rel="alternate" hreflang="en" href="https://petarivanov03.github.io/portfolio/" />
+  <link rel="alternate" hreflang="bg" href="https://petarivanov03.github.io/portfolio/bg/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Петър Иванов · малки уеб приложения" />
+  <meta property="og:description" content="Малки уеб приложения от Петър Иванов. Всяко отговаря на един въпрос." />
+  <meta property="og:url" content="https://petarivanov03.github.io/portfolio/bg/" />
+  <meta property="og:image" content="https://petarivanov03.github.io/portfolio/assets/img/share.png" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+  <a class="skip" href="#weather">Към приложенията</a>
+  <header class="wrap">
+    <nav class="links">
+      <a href="https://github.com/PetarIvanov03">GitHub</a>
+      <a href="../" lang="en" hreflang="en">English</a>
+    </nav>
+    <div class="hero">
+      <h1>Петър Иванов</h1>
+      <p class="lead">Правя малки уеб приложения. Всяко отговаря на един въпрос.</p>
+      <p class="who">Студент по информатика в Нов български университет, в менторската програма на SAP. Най-вече backend, със C#/.NET и Java.</p>
+    </div>
+  </header>
+  <main>
+    <section class="app weather" id="weather">
+      <div class="wrap">
+        <div class="about">
+          <p class="name"><img src="../assets/img/weather-icon.webp" width="40" height="40" alt="" />Weather</p>
+          <h2>Да взема ли яке?</h2>
+          <p class="what">Времето сега, по часове и за следващите 14 дни, върху снимка на същото небе. Отваря се веднага, без реклами и без профил.</p>
+          <p class="made">Чист JavaScript, Open-Meteo. Без framework и без build.</p>
+          <p class="go">
+            <a class="button" href="https://ivanovp.site">Отвори Weather</a>
+            <a class="button second" href="https://github.com/PetarIvanov03/Weather">Код</a>
+            <a class="quiet" href="../report/?app=weather">Докладвай проблем</a>
+          </p>
+        </div>
+        <div class="shots">
+          <picture><img src="../assets/img/weather-1.webp" width="560" height="1160" alt="Сега в София: 7 градуса, облачно, и следващите часове" /></picture>
+          <picture class="two"><img src="../assets/img/weather-2.webp" width="560" height="1160" alt="Последните седем дни" /></picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="app spendings" id="spendings">
+      <div class="wrap">
+        <div class="about">
+          <p class="name"><img src="../assets/img/spendings-icon.webp" width="40" height="40" alt="" />Разходи</p>
+          <h2>Къде отидоха парите?</h2>
+          <p class="what">Четиричленно семейство записва какво харчи с три докосвания, дори без интернет в магазина. Разходът е общ или само твой.</p>
+          <p class="made">React, TypeScript, Supabase с права за всеки ред.</p>
+          <p class="go">
+            <a class="button" href="https://petarivanov03.github.io/spendings-list/demo/">Пробвай демото</a>
+            <a class="button second" href="https://github.com/PetarIvanov03/spendings-list">Код</a>
+            <a class="quiet" href="../report/?app=spendings">Докладвай проблем</a>
+          </p>
+        </div>
+        <div class="shots">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/img/spendings-1-dark.webp" /><img src="../assets/img/spendings-1-light.webp" width="560" height="1160" alt="Списъкът с разходи по дни" loading="lazy" /></picture>
+          <picture class="two"><source media="(prefers-color-scheme: dark)" srcset="../assets/img/spendings-2-dark.webp" /><img src="../assets/img/spendings-2-light.webp" width="560" height="1160" alt="Къде отиде месецът, по категории" loading="lazy" /></picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="app wealth" id="wealth">
+      <div class="wrap">
+        <div class="about">
+          <p class="name"><img src="../assets/img/wealth-icon.webp" width="40" height="40" alt="" />Wealth Management</p>
+          <h2>Колко е всичко общо?</h2>
+          <p class="what">ETF-и, злато, пари в брой, спестявания, кола и заеми в едно число. Криптира се още в браузъра и базата вижда само шифрован текст.</p>
+          <p class="made">React, Supabase, Web Crypto.</p>
+          <p class="go">
+            <a class="button" href="https://petarivanov03.github.io/Wealth-Management/#/demo">Пробвай демото</a>
+            <a class="button second" href="https://github.com/PetarIvanov03/Wealth-Management">Код</a>
+            <a class="quiet" href="../report/?app=wealth">Докладвай проблем</a>
+          </p>
+        </div>
+        <div class="shots">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/img/wealth-1-dark.webp" /><img src="../assets/img/wealth-1-light.webp" width="560" height="1160" alt="Прегледът: едно число и от какво е съставено" loading="lazy" /></picture>
+          <picture class="two"><source media="(prefers-color-scheme: dark)" srcset="../assets/img/wealth-2-dark.webp" /><img src="../assets/img/wealth-2-light.webp" width="560" height="1160" alt="Как се е променяло по месеци" loading="lazy" /></picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="app ezfit" id="ezfit">
+      <div class="wrap">
+        <div class="about">
+          <p class="name"><img src="../assets/img/ezfit-icon.webp" width="40" height="40" alt="" />EzFit</p>
+          <h2>Колко мога да хапна още днес?</h2>
+          <p class="what">Пишеш едно изречение или добавяш снимка: ядене, тренировка, сън. AI попълва числата, ти ги проверяваш и записваш. Приложението е на английски.</p>
+          <p class="made">ASP.NET Core, PostgreSQL, React, Gemini.</p>
+          <p class="go">
+            <a class="button" href="https://ez-fit.vercel.app/demo">Пробвай демото</a>
+            <a class="button second" href="https://github.com/PetarIvanov03/EzFit">Код</a>
+            <a class="quiet" href="../report/?app=ezfit">Докладвай проблем</a>
+          </p>
+        </div>
+        <div class="shots">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/img/ezfit-1-dark.webp" /><img src="../assets/img/ezfit-1-light.webp" width="560" height="1160" alt="Днес: остават 905 kcal и едно поле за изречение или снимка" loading="lazy" /></picture>
+          <picture class="two"><source media="(prefers-color-scheme: dark)" srcset="../assets/img/ezfit-2-dark.webp" /><img src="../assets/img/ezfit-2-light.webp" width="560" height="1160" alt="Проверка преди запис: какво е прочетено от изречението" loading="lazy" /></picture>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="wrap me">
+    <h2>За мен</h2>
+    <p>Харесвам приложения, които правят едно нещо и го правят на телефон, с една ръка. Тези четири тръгнаха от нещо, което трябваше на мен или на семейството ми, и повечето се ползват всеки ден.</p>
+    <p>Правя ги цели: екраните, базата, сървъра и хостинга.</p>
+    <p class="go">
+      <a class="button" href="https://github.com/PetarIvanov03">Още в GitHub</a>
+      <a class="quiet" href="../report/">Докладвай проблем</a>
+    </p>
+  </div>
+  <footer class="wrap"><p class="foot">Без бисквитки и без следене. Хората и сумите на снимките са измислени.</p></footer>
+</body>
+</html>
