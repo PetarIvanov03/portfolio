@@ -13,6 +13,7 @@
   --accent: #121417; --on-accent: #ffffff; --accent-text: #121417; --accent-soft: #e2e4e8;
   --positive: #156c3c; --positive-soft: #dff2e6; --negative: #b3261e; --negative-soft: #fce7e5;
   --weather: #24405a; --spendings: #2456d6; --wealth: #0e5142; --ezfit: #f7dcc2; --ezfit-ink: #3b1a07; --srokove: #ffc94a; --srokove-ink: #2b2003;
+  --nbu: #cde5d6; --nbu-ink: #12261b;
   --phone: #0b0c0e;
   --font: 'Sofia Sans', system-ui, sans-serif;
   --font-head: 'Sofia Sans Condensed', 'Arial Narrow', system-ui, sans-serif;
@@ -25,7 +26,7 @@
     --text: #f2f3f5; --text-2: #c3c8cf; --text-3: #9aa2ac;
     --accent: #f2f3f5; --on-accent: #121417; --accent-text: #f2f3f5; --accent-soft: #2a2e34;
     --positive: #7fd3a2; --positive-soft: #14301f; --negative: #ff9a90; --negative-soft: #3b1916;
-    --ezfit: #3f1d0a; --ezfit-ink: #fbe3cf; --srokove: #4a3a08; --srokove-ink: #ffe9b0;
+    --ezfit: #3f1d0a; --ezfit-ink: #fbe3cf; --srokove: #4a3a08; --srokove-ink: #ffe9b0; --nbu: #1e3a2b; --nbu-ink: #d9f0e2;
   }
 }
 
@@ -54,6 +55,7 @@ a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; 
 .app { background: var(--field); color: var(--ink, #ffffff); overflow: hidden; }
 .weather { --field: var(--weather); } .spendings { --field: var(--spendings); }
 .wealth { --field: var(--wealth); } .ezfit { --field: var(--ezfit); --ink: var(--ezfit-ink); }
+.nbu { --field: var(--nbu); --ink: var(--nbu-ink); }
 .srokove { --field: var(--srokove); --ink: var(--srokove-ink); }
 .about { padding-block: 44px 36px; }
 .name { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; font-weight: 700; font-size: 19px; }
@@ -67,6 +69,9 @@ a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; 
 .go .quiet { display: inline-flex; align-items: center; min-height: 48px; padding-inline: 4px; }
 .shots { display: flex; justify-content: center; height: 400px; overflow: hidden; }
 .shots img { width: 268px; height: auto; border: 7px solid var(--phone); border-bottom: 0; border-radius: 36px 36px 0 0; background: var(--phone); }
+/* For a computer: a wide screen that goes on beyond the edge. */
+.screen { justify-content: flex-start; height: 380px; min-width: 0; overflow: visible; }
+.screen img { width: max(660px, 100vw); max-width: none; border-width: 6px; border-right: 0; border-radius: 14px 0 0 0; }
 .shots .two { display: none; }
 
 .me { padding-block: 56px 64px; }
@@ -85,6 +90,9 @@ a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; 
   .shots img { width: 100%; }
   .shots picture:first-child { padding-top: 72px; }
   .shots .two { display: block; padding-top: 152px; }
+  .screen { height: 480px; }
+  .screen picture { flex: none; }
+  .screen img { width: max(860px, 60vw); }
 }
 
 /* Report a problem */
