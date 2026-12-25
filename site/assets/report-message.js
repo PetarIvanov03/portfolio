@@ -4,6 +4,7 @@ export const APPS = {
   spendings: { repo: 'spendings-list', bg: 'Разходи', en: 'Spendings', open: false },
   wealth: { repo: 'Wealth-Management', bg: 'Wealth Management', en: 'Wealth Management', open: false },
   ezfit: { repo: 'EzFit', bg: 'EzFit', en: 'EzFit', open: true },
+  nbu: { repo: 'nbu-lekcii', bg: 'НБУ лекции', en: 'НБУ лекции', open: false },
   srokove: { repo: 'srokove', bg: 'Срокове', en: 'Срокове', open: false },
   portfolio: { repo: 'portfolio', bg: 'Този сайт', en: 'This site', open: true },
 }

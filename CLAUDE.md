@@ -28,7 +28,8 @@ personal data here.
 ## Rules
 
 - The repo is **public**: no keys, no e-mail or phone number, no real amounts or names in pictures.
-- Pictures of the apps come only from their demos, at 560 px, WebP, light and dark, each under 200 KB.
+- Pictures of the apps come only from their demos, at 560 px (1360 px for one that is used on a
+  computer, with the class `screen`), WebP, light and dark, each under 200 KB.
 - No claims that cannot be checked, no "coming soon".
 
 ## Branches
