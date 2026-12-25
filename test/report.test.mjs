@@ -28,6 +28,7 @@ test('the message: title, words, then only the facts that are known', () => {
 test('GitHub is offered only where a public report shows nobody’s money', () => {
   assert.equal(issueAddress('bg', 'spendings', 'x', []), '')
   assert.equal(issueAddress('bg', 'wealth', 'x', []), '')
+  assert.equal(issueAddress('bg', 'srokove', 'x', []), '')
   assert.equal(issueAddress('en', '', 'x', []), '')
   const url = new URL(issueAddress('en', 'weather', 'No rain & no sun', [['Version', '2.3']]))
   assert.equal(url.pathname, '/PetarIvanov03/Weather/issues/new')
