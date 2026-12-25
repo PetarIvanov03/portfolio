@@ -16,7 +16,7 @@ HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; one JavaScript module &nbsp;·&nbsp; GitH
 <br />
 
 > [!NOTE]
-> **Not live yet.** After the first release it opens at **https://petarivanov03.github.io/portfolio/**. Until then: `npx serve site`.
+> **Open it:** **https://petarivanov03.github.io/portfolio/**, or [in Bulgarian](https://petarivanov03.github.io/portfolio/bg/).
 
 <p align="center">
   <picture>
