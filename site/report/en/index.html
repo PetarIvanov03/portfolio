@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>Report a problem</title>
+  <meta name="description" content="Write what happened and send it to me. It takes half a minute." />
+  <link rel="canonical" href="https://petarivanov03.github.io/portfolio/report/en/" />
+  <link rel="alternate" hreflang="bg" href="https://petarivanov03.github.io/portfolio/report/" />
+  <link rel="alternate" hreflang="en" href="https://petarivanov03.github.io/portfolio/report/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Report a problem" />
+  <meta property="og:description" content="Write what happened and send it to me. It takes half a minute." />
+  <meta property="og:url" content="https://petarivanov03.github.io/portfolio/report/en/" />
+  <meta property="og:image" content="https://petarivanov03.github.io/portfolio/assets/img/share.png" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="../../assets/img/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <script type="module" src="../../assets/report.js"></script>
+</head>
+<body>
+  <main class="wrap report">
+    <nav class="links">
+      <a href="../../">All apps</a>
+      <a href="../" lang="bg" hreflang="bg">Български</a>
+    </nav>
+    <h1>Something wrong?</h1>
+    <p class="lead">Write what happened and send it to me. It takes half a minute.</p>
+    <noscript><p class="status bad">This page needs JavaScript. Please open an issue on GitHub instead.</p></noscript>
+    <form id="form" novalidate>
+      <fieldset>
+        <legend>Where?</legend>
+        <div class="apps">
+          <label><input type="radio" name="app" value="weather" /><img src="../../assets/img/weather-icon.webp" width="32" height="32" alt="" />Weather</label>
+          <label><input type="radio" name="app" value="spendings" /><img src="../../assets/img/spendings-icon.webp" width="32" height="32" alt="" />Spendings</label>
+          <label><input type="radio" name="app" value="wealth" /><img src="../../assets/img/wealth-icon.webp" width="32" height="32" alt="" />Wealth</label>
+          <label><input type="radio" name="app" value="ezfit" /><img src="../../assets/img/ezfit-icon.webp" width="32" height="32" alt="" />EzFit</label>
+          <label><input type="radio" name="app" value="portfolio" /><img src="../../assets/img/icon.svg" width="32" height="32" alt="" />This site</label>
+        </div>
+        <p class="error" id="app-error" role="alert" hidden></p>
+      </fieldset>
+      <div>
+        <label class="label" for="what">What happened?</label>
+        <p class="hint" id="what-hint">What you pressed and what you expected to see. No amounts or names needed.</p>
+        <textarea id="what" name="what" rows="5" maxlength="4000" aria-describedby="what-hint what-error"></textarea>
+        <p class="error" id="what-error" role="alert" hidden></p>
+      </div>
+      <div>
+        <p class="label" id="file-label">A screenshot</p>
+        <p class="hint" id="file-hint">If you have one. Check that it does not show something you would rather keep.</p>
+        <p class="go" id="add"><span class="button second file">Add a picture<input id="file" type="file" accept="image/*" aria-labelledby="file-label" aria-describedby="file-hint" /></span></p>
+        <div class="picture" id="picture" hidden>
+          <img id="preview" alt="The chosen picture" width="72" height="96" />
+          <button class="button second" id="remove" type="button">Remove the picture</button>
+        </div>
+      </div>
+      <div class="facts">
+        <p class="label">I add this too</p>
+        <dl id="facts"></dl>
+      </div>
+      <div class="send">
+        <p class="status" id="status" role="status" hidden></p>
+        <button class="button" type="submit">Send</button>
+        <button class="button second" id="copy" type="button">Copy the text</button>
+        <p class="hint">Opens the list for sharing: choose how to send it to me. Nothing is uploaded.</p>
+        <p class="hint" id="github" hidden>Do you use GitHub? <a id="issue" href="https://github.com/PetarIvanov03">Open an issue there</a>, where everybody can read it.</p>
+        <pre class="message" id="message" tabindex="0" hidden></pre>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
