@@ -36,6 +36,8 @@ personal data here.
 - `main` is what is live and is **the user's only**: never push to it, never open a pull request into it.
 - Work on `feature/<name>` from `develop`, pull request into `develop`. The user reviews and merges.
 - Never force-push, never use `--no-verify`.
+- The number of a version (`2026.12.1`) is given by `.github/version.mjs` after a merge into `main`, with a tag and a release.
+  Nobody types it, and that file is a copy, the same in all the apps: it is not changed here.
 
 ## Ask first
 
