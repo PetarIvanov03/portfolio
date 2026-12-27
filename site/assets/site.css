@@ -60,6 +60,7 @@ a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; 
 .about { padding-block: 44px 36px; }
 .name { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; font-weight: 700; font-size: 19px; }
 .name img { width: 40px; height: 40px; border-radius: 10px; }
+.beta { padding: 2px 10px; border: 1px solid currentColor; border-radius: 999px; font-size: 16px; line-height: 1.4; }
 .what { max-width: 46ch; margin-top: 20px; font-size: 19px; }
 .made { margin-top: 14px; font-size: 16px; }
 .go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }

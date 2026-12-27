@@ -59,7 +59,7 @@ HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; one JavaScript module &nbsp;·&nbsp; GitH
 | :-- | :-- |
 | Pages | Plain HTML and CSS in `site/`, no build |
 | Report page | One ES module; `navigator.share`, with copying as the second way |
-| Font | Sofia Sans, from this site |
+| Font | [Sofia Sans](https://github.com/lettersoup/Sofia-Sans), from this site, under the [Open Font License](site/assets/fonts/LICENSE.txt) |
 | Hosting | GitHub Pages, only from `main` |
 
 ```mermaid
