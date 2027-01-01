@@ -2,7 +2,7 @@
 export const APPS = {
   weather: { repo: 'weather', bg: 'Weather', en: 'Weather', open: true },
   spendings: { repo: 'spendings-list', bg: 'Разходи', en: 'Spendings', open: false },
-  wealth: { repo: 'Wealth-Management', bg: 'Wealth Management', en: 'Wealth Management', open: false },
+  wealth: { repo: 'wealth-management', bg: 'Wealth Management', en: 'Wealth Management', open: false },
   ezfit: { repo: 'ezfit', bg: 'EzFit', en: 'EzFit', open: true },
   nbu: { repo: 'nbu-lectures', bg: 'НБУ лекции', en: 'НБУ лекции', open: false },
   srokove: { repo: 'expiry-tracker', bg: 'Срокове', en: 'Срокове', open: false },
