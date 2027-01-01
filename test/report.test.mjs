@@ -31,7 +31,7 @@ test('GitHub is offered only where a public report shows nobody’s money', () =
   assert.equal(issueAddress('bg', 'srokove', 'x', []), '')
   assert.equal(issueAddress('en', '', 'x', []), '')
   const url = new URL(issueAddress('en', 'weather', 'No rain & no sun', [['Version', '2.3']]))
-  assert.equal(url.pathname, '/PetarIvanov03/Weather/issues/new')
+  assert.equal(url.pathname, '/PetarIvanov03/weather/issues/new')
   assert.equal(url.searchParams.get('title'), 'No rain & no sun')
   assert.equal(url.searchParams.get('body'), 'No rain & no sun\n\n- Version: 2.3')
   assert.ok(Object.values(APPS).every((app) => app.bg && app.en && app.repo))
