@@ -1,11 +1,11 @@
 /** The apps a report can be about. `open`: it may also go to GitHub, where everybody can read it. */
 export const APPS = {
-  weather: { repo: 'Weather', bg: 'Weather', en: 'Weather', open: true },
+  weather: { repo: 'weather', bg: 'Weather', en: 'Weather', open: true },
   spendings: { repo: 'spendings-list', bg: 'Разходи', en: 'Spendings', open: false },
   wealth: { repo: 'Wealth-Management', bg: 'Wealth Management', en: 'Wealth Management', open: false },
-  ezfit: { repo: 'EzFit', bg: 'EzFit', en: 'EzFit', open: true },
-  nbu: { repo: 'nbu-lekcii', bg: 'НБУ лекции', en: 'НБУ лекции', open: false },
-  srokove: { repo: 'srokove', bg: 'Срокове', en: 'Срокове', open: false },
+  ezfit: { repo: 'ezfit', bg: 'EzFit', en: 'EzFit', open: true },
+  nbu: { repo: 'nbu-lectures', bg: 'НБУ лекции', en: 'НБУ лекции', open: false },
+  srokove: { repo: 'expiry-tracker', bg: 'Срокове', en: 'Срокове', open: false },
   portfolio: { repo: 'portfolio', bg: 'Този сайт', en: 'This site', open: true },
 }
 
