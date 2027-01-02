@@ -25,7 +25,7 @@ for (const file of files.filter((f) => f.endsWith('.html'))) {
       if (name !== 'a' && !['canonical', 'alternate'].includes(a.rel)) problems.push(`${file}: loads ${address} from another site`)
       continue
     }
-    const [local, id] = address.replace(/^\/portfolio\//, '/').split(/[?]/)[0].split('#')
+    const [local, id] = address.split(/[?]/)[0].split('#')
     if (address.startsWith('#')) { if (!ids.includes(address.slice(1))) problems.push(`${file}: ${address} is missing`); continue }
     let target = path.join(root, local.startsWith('/') ? '' : path.dirname(file), local)
     if (local.endsWith('/') || local === '') target = path.join(target, 'index.html')

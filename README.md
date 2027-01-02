@@ -16,7 +16,7 @@ HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; one JavaScript module &nbsp;·&nbsp; GitH
 <br />
 
 > [!NOTE]
-> **Open it:** **https://petarivanov03.github.io/portfolio/**, or [in Bulgarian](https://petarivanov03.github.io/portfolio/bg/).
+> **Open it:** **https://ivanovp.site/**, or [in Bulgarian](https://ivanovp.site/bg/).
 
 <p align="center">
   <picture>
