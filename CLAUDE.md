@@ -8,7 +8,10 @@ personal data here.
 
 ## Architecture
 
-- Plain HTML, CSS and one ES module in `site/`. No framework, no build, no packages. Only `site/` is published.
+- Plain HTML, CSS and one ES module in `site/`. No framework, no build, no packages. Only `site/` is published, at
+  `ivanovp.site` (Settings > Pages). The old `petarivanov03.github.io/portfolio` leads there by itself.
+- `assets/weather-moved.js`, only on `index.html`: Weather was at `ivanovp.site` until January 2027 and its old icons still
+  open it, so they are sent to `weather.ivanovp.site`. For the same reason **this site never gets a manifest**.
 - Two languages, apart: `site/index.html` and `site/bg/index.html`, `site/report/index.html` (Bulgarian) and
   `site/report/en/index.html`. A change in one is made in the other; `scripts/check.mjs` compares them.
 - Look: black on white, `Sofia Sans`, one flat field in the colour of each app. The tokens are at the top of `site.css`.
@@ -21,8 +24,8 @@ personal data here.
 - It has no server. The person shares the text and the picture with an app of their choice, or copies the text.
   Never say "sent": the page cannot know that.
 - Everything that goes into the message is shown first, under "I add this too".
-- What is typed is kept in `sessionStorage` under `portfolio:report`, until the tab is closed. All sites under
-  `petarivanov03.github.io` share one storage, so nothing private is ever kept there.
+- What is typed is kept in `sessionStorage` under `portfolio:report`, until the tab is closed. Nothing private is
+  ever kept there.
 - GitHub is offered only for apps without private data (`open` in `APPS`): an issue in a public repo is read by everybody.
 
 ## Rules
